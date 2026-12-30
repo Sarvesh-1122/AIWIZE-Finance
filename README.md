@@ -115,3 +115,26 @@ AIWIZE-Finance/
 ├── mvnw
 └── mvnw.cmd
 ```
+
+
+
+
+## 🗄️ Database Configuration
+
+AIWIZE Finance uses a relational database to store and manage customer, employee, loan application, loan, EMI schedule, payment, and document information.
+
+### Database Setup
+
+1. Install and configure MySQL Server.
+2. Create the project database.
+3. Configure database connection details using environment variables.
+
+### Environment Variables
+
+| Variable | Description |
+|---|---|
+| `DB_URL` | Database connection URL |
+| `DB_USERNAME` | Database username |
+| `DB_PASSWORD` | Database password |
+
+**Security Note:** Never commit actual database credentials, passwords, or sensitive information to GitHub.
