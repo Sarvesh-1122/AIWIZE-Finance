@@ -138,3 +138,110 @@ AIWIZE Finance uses a relational database to store and manage customer, employee
 | `DB_PASSWORD` | Database password |
 
 **Security Note:** Never commit actual database credentials, passwords, or sensitive information to GitHub.
+
+
+
+
+## ⚙️ How to Run Locally
+
+Follow these steps to run AIWIZE Finance on your local machine.
+
+### Prerequisites
+
+- Java JDK
+- Apache Maven (optional, Maven Wrapper is included)
+- MySQL Server
+- Git
+- Spring Tool Suite (STS) or Eclipse IDE
+
+### Installation Steps
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/Sarvesh-1122/AIWIZE-Finance.git
+```
+
+**2. Navigate to the project directory**
+
+```bash
+cd AIWIZE-Finance
+```
+
+**3. Configure database environment variables**
+
+Set `DB_URL`, `DB_USERNAME`, and `DB_PASSWORD`.
+
+**4. Run the application on Windows**
+
+```bash
+mvnw.cmd spring-boot:run
+```
+
+**5. Access the application**
+
+```text
+http://localhost:8080
+```
+
+
+
+
+
+## 🏗️ Build Instructions
+
+To build the project and generate the executable JAR file, run:
+
+**Windows:**
+
+```bash
+mvnw.cmd clean package
+```
+
+**Linux/macOS:**
+
+```bash
+./mvnw clean package
+```
+
+The generated JAR file will be available inside the `target/` directory.
+
+
+
+
+## 🔗 API Documentation
+
+The application exposes RESTful APIs for managing the loan application lifecycle.
+
+API modules include:
+
+- Customer Management
+- Employee Management
+- Branch Management
+- Credit Policy Management
+- Loan Application Management
+- Loan Management
+- Loan Document Management
+- EMI Schedule Management
+- Payment Management
+
+**Base URL:**
+
+```text
+http://localhost:8080
+```
+
+
+
+
+
+## 👨‍💻 Author
+
+**Sarvesh Yadav**
+
+- GitHub: [Sarvesh-1122](https://github.com/Sarvesh-1122)
+- LinkedIn: [Sarvesh Yadav](https://www.linkedin.com/in/sarvesh-yadav-131b46317)
+
+
+
+
