@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loan Management - AIWIZE Finance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <h2>AIWIZE <span>Finance</span></h2>
+    <a href="index.html">Back to Dashboard</a>
+</header>
+
+<main class="main-content">
+
+    <h1>Loan Management</h1>
+    <p>Manage all approved and disbursed loans</p>
+
+    <section class="panel">
+        <h2 id="formHeading">Add New Loan</h2>
+
+        <form id="loanForm" class="form-grid">
+
+            <input type="number" id="applicationId"
+                   placeholder="Application ID" min="1" required>
+
+            <input type="number" id="customerId"
+                   placeholder="Customer ID" min="1" required>
+
+            <input type="number" id="branchId"
+                   placeholder="Branch ID" min="1" required>
+
+            <input type="text" id="loanAccountNumber"
+                   placeholder="Loan Account Number" required>
+
+            <input type="number" id="principalAmount"
+                   placeholder="Principal Amount" min="1" step="0.01" required>
+
+            <input type="number" id="interestRate"
+                   placeholder="Interest Rate (%)" min="0" step="0.01" required>
+
+            <input type="number" id="tenureMonths"
+                   placeholder="Tenure (Months)" min="1" required>
+
+            <input type="number" id="monthlyEmi"
+                   placeholder="Monthly EMI" min="0" step="0.01" required>
+
+            <input type="number" id="outstandingAmount"
+                   placeholder="Outstanding Amount" min="0" step="0.01" required>
+
+            <input type="date" id="disbursementDate" required>
+
+            <select id="loanStatus" required>
+                <option value="">Select Loan Status</option>
+                <option value="ACTIVE">ACTIVE</option>
+                <option value="CLOSED">CLOSED</option>
+                <option value="DEFAULTED">DEFAULTED</option>
+            </select>
+
+            <button type="submit" id="submitButton">
+                Add Loan
+            </button>
+
+            <button type="button" id="cancelEdit"
+                    style="display:none;">
+                Cancel Edit
+            </button>
+
+        </form>
+
+        <p id="message"></p>
+    </section>
+
+    <section class="panel">
+        <h2>All Loans</h2>
+
+        <button type="button" id="refreshLoans">
+            Refresh Loans
+        </button>
+
+        <br><br>
+
+        <div style="overflow-x:auto;">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Account Number</th>
+                        <th>Application ID</th>
+                        <th>Customer ID</th>
+                        <th>Principal</th>
+                        <th>Interest</th>
+                        <th>EMI</th>
+                        <th>Outstanding</th>
+                        <th>Tenure</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="loanTableBody"></tbody>
+            </table>
+        </div>
+    </section>
+
+</main>
+
+<script src="loans.js"></script>
+</body>
+</html>

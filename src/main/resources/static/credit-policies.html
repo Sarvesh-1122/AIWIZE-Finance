@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Credit Policy Management - AIWIZE Finance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <h2>AIWIZE <span>Finance</span></h2>
+    <a href="index.html">Back to Dashboard</a>
+</header>
+
+<main class="main-content">
+
+    <h1>Credit Policy Management</h1>
+    <p>Manage all credit policies</p>
+
+    <section class="panel">
+        <h2>Add New Credit Policy</h2>
+
+        <form id="creditPolicyForm" class="form-grid">
+
+            <input type="text" id="policyName"
+                   placeholder="Policy Name" required>
+
+            <input type="text" id="policyCode"
+                   placeholder="Policy Code" required>
+
+            <input type="number" id="minLoanAmount"
+                   placeholder="Minimum Loan Amount" required>
+
+            <input type="number" id="maxLoanAmount"
+                   placeholder="Maximum Loan Amount" required>
+
+            <input type="number" id="interestRate"
+                   placeholder="Interest Rate (%)"
+                   step="0.01" required>
+
+            <input type="number" id="minCreditScore"
+                   placeholder="Minimum Credit Score" required>
+
+            <input type="number" id="maxTenureMonths"
+                   placeholder="Maximum Tenure (Months)" required>
+
+            <select id="active" required>
+                <option value="true">ACTIVE</option>
+                <option value="false">INACTIVE</option>
+            </select>
+
+            <button type="submit">Add Credit Policy</button>
+
+        </form>
+    </section>
+
+    <section class="panel">
+        <h2>All Credit Policies</h2>
+
+        <button type="button" id="refreshPolicies">
+            Refresh Policies
+        </button>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Policy Name</th>
+                    <th>Policy Code</th>
+                    <th>Min Amount</th>
+                    <th>Max Amount</th>
+                    <th>Interest Rate</th>
+                    <th>Min Credit Score</th>
+                    <th>Max Tenure</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            <tbody id="policyTableBody"></tbody>
+        </table>
+    </section>
+
+</main>
+
+<script src="credit-policies.js"></script>
+
+</body>
+</html>

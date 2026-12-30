@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EMI Schedule Management - AIWIZE Finance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <h2>AIWIZE <span>Finance</span></h2>
+    <a href="index.html">Back to Dashboard</a>
+</header>
+
+<main class="main-content">
+
+    <h1>EMI Schedule Management</h1>
+    <p>Manage loan installment schedules and payments</p>
+
+    <section class="panel">
+        <h2 id="formHeading">Add New EMI Schedule</h2>
+
+        <form id="emiForm" class="form-grid">
+
+            <input type="number" id="loanId"
+                   placeholder="Loan ID" min="1" required>
+
+            <input type="number" id="installmentNumber"
+                   placeholder="Installment Number" min="1" required>
+
+            <input type="date" id="dueDate" required>
+
+            <input type="number" id="principalAmount"
+                   placeholder="Principal Amount" min="0"
+                   step="0.01" required>
+
+            <input type="number" id="interestAmount"
+                   placeholder="Interest Amount" min="0"
+                   step="0.01" required>
+
+            <input type="number" id="emiAmount"
+                   placeholder="EMI Amount" min="0"
+                   step="0.01" required>
+
+            <input type="number" id="paidAmount"
+                   placeholder="Paid Amount" min="0"
+                   step="0.01" required>
+
+            <input type="date" id="paymentDate"
+                   placeholder="Payment Date">
+
+            <select id="paymentStatus" required>
+                <option value="">Select Payment Status</option>
+                <option value="PENDING">PENDING</option>
+                <option value="PAID">PAID</option>
+                <option value="OVERDUE">OVERDUE</option>
+            </select>
+
+            <button type="submit" id="submitButton">
+                Add EMI Schedule
+            </button>
+
+            <button type="button" id="cancelEdit"
+                    style="display:none;">
+                Cancel Edit
+            </button>
+
+        </form>
+
+        <p id="message"></p>
+    </section>
+
+    <section class="panel">
+        <h2>All EMI Schedules</h2>
+
+        <button type="button" id="refreshEmi">
+            Refresh EMI Schedules
+        </button>
+
+        <br><br>
+
+        <div style="overflow-x:auto;">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Loan ID</th>
+                        <th>Installment No.</th>
+                        <th>Due Date</th>
+                        <th>Principal</th>
+                        <th>Interest</th>
+                        <th>EMI Amount</th>
+                        <th>Paid Amount</th>
+                        <th>Payment Date</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="emiTableBody"></tbody>
+            </table>
+        </div>
+    </section>
+
+</main>
+
+<script src="emi-schedules.js"></script>
+</body>
+</html>

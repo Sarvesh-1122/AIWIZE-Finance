@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loan Documents - AIWIZE Finance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <h2>AIWIZE <span>Finance</span></h2>
+    <a href="index.html">Back to Dashboard</a>
+</header>
+
+<main class="main-content">
+
+    <h1>Loan Document Management</h1>
+    <p>Manage and verify customer loan documents</p>
+
+    <!-- Add Document Form -->
+    <section class="panel">
+
+        <h2 id="formHeading">Add New Loan Document</h2>
+
+        <form id="documentForm" class="form-grid">
+
+            <input type="number" id="loanId"
+                   placeholder="Loan ID" min="1" required>
+
+            <select id="documentType" required>
+                <option value="">Select Document Type</option>
+                <option value="PAN">PAN Card</option>
+                <option value="AADHAAR">Aadhaar Card</option>
+                <option value="ADDRESS_PROOF">Address Proof</option>
+                <option value="INCOME_PROOF">Income Proof</option>
+                <option value="BANK_STATEMENT">Bank Statement</option>
+                <option value="PHOTO">Photograph</option>
+                <option value="OTHER">Other</option>
+            </select>
+
+            <input type="text" id="documentName"
+                   placeholder="Document Name" required>
+
+            <input type="text" id="filePath"
+                   placeholder="File Path / Location" required>
+
+            <input type="number" id="fileSize"
+                   placeholder="File Size (Bytes)" min="0">
+
+            <input type="text" id="contentType"
+                   placeholder="Content Type (e.g. application/pdf)">
+
+            <select id="verificationStatus" required>
+                <option value="">Select Verification Status</option>
+                <option value="PENDING">PENDING</option>
+                <option value="VERIFIED">VERIFIED</option>
+                <option value="REJECTED">REJECTED</option>
+            </select>
+
+            <input type="text" id="remarks"
+                   placeholder="Remarks">
+
+            <button type="submit" id="submitButton">
+                Add Document
+            </button>
+
+            <button type="button" id="cancelEdit"
+                    style="display:none;">
+                Cancel Edit
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- All Documents -->
+    <section class="panel">
+
+        <h2>All Loan Documents</h2>
+
+        <button type="button" id="refreshDocuments">
+            Refresh Documents
+        </button>
+
+        <div style="overflow-x:auto;">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Loan ID</th>
+                        <th>Document Type</th>
+                        <th>Document Name</th>
+                        <th>File Path</th>
+                        <th>File Size</th>
+                        <th>Content Type</th>
+                        <th>Verification Status</th>
+                        <th>Remarks</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="documentTableBody"></tbody>
+            </table>
+
+        </div>
+
+    </section>
+
+</main>
+
+<script src="documents.js"></script>
+
+</body>
+</html>

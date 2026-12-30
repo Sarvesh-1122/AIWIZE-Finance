@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIWIZE Finance - Customers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top-header">
+    <h2>AIWIZE <span>Finance</span></h2>
+    <a href="index.html">Back to Dashboard</a>
+</header>
+
+<main class="customer-container">
+
+    <h1>Customer Management</h1>
+    <p>Manage all registered customers</p>
+
+    <section class="customer-form">
+        <h2>Add New Customer</h2>
+
+        <form id="customerForm">
+
+            <input type="text" id="fullName"
+                   placeholder="Full Name" required>
+
+            <input type="email" id="email"
+                   placeholder="Email Address" required>
+
+            <input type="text" id="phone"
+                   placeholder="Phone Number" required>
+
+            <input type="date" id="dateOfBirth"
+                   required>
+
+            <select id="gender" required>
+                <option value="">Select Gender</option>
+                <option value="MALE">Male</option>
+                <option value="FEMALE">Female</option>
+                <option value="OTHER">Other</option>
+            </select>
+
+            <input type="text" id="panNumber"
+                   placeholder="PAN Number">
+
+            <input type="number" id="branchId"
+                   placeholder="Branch ID" required>
+
+            <input type="text" id="address"
+                   placeholder="Address">
+
+            <input type="text" id="city"
+                   placeholder="City">
+
+            <input type="text" id="state"
+                   placeholder="State">
+
+            <input type="text" id="pincode"
+                   placeholder="Pincode">
+
+            <button type="submit">Add Customer</button>
+        </form>
+
+        <p id="message"></p>
+    </section>
+
+    <section class="customer-list">
+        <h2>All Customers</h2>
+
+        <button onclick="loadCustomers()">
+            Refresh Customers
+        </button>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                </tr>
+            </thead>
+
+            <tbody id="customerTable">
+            </tbody>
+        </table>
+    </section>
+
+</main>
+
+<script src="customers.js"></script>
+</body>
+</html>

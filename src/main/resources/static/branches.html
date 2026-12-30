@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Branch Management - AIWIZE Finance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h2>AIWIZE <span>Finance</span></h2>
+        <a href="index.html">Back to Dashboard</a>
+    </header>
+
+    <main class="main-content">
+
+        <h1>Branch Management</h1>
+        <p>Manage all registered branches</p>
+
+        <!-- Add New Branch -->
+        <section class="panel">
+            <h2>Add New Branch</h2>
+
+            <form id="branchForm" class="form-grid">
+
+                <input type="text" id="branchName"
+                    placeholder="Branch Name" required>
+
+                <input type="text" id="branchCode"
+                    placeholder="Branch Code" required>
+
+                <input type="text" id="ifscCode"
+                    placeholder="IFSC Code" required>
+
+                <input type="text" id="phone"
+                    placeholder="Phone Number" required>
+
+                <input type="text" id="address"
+                    placeholder="Address" required>
+
+                <input type="text" id="city"
+                    placeholder="City" required>
+
+                <input type="text" id="state"
+                    placeholder="State" required>
+
+                <input type="text" id="pincode"
+                    placeholder="Pincode" required>
+
+                <button type="submit">Add Branch</button>
+
+            </form>
+
+            <p id="message"></p>
+        </section>
+
+        <!-- All Branches -->
+        <section class="panel">
+
+            <h2>All Branches</h2>
+
+            <button type="button" onclick="loadBranches()">
+                Refresh Branches
+            </button>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Branch Name</th>
+                        <th>Branch Code</th>
+                        <th>IFSC Code</th>
+                        <th>City</th>
+                        <th>Phone</th>
+                    </tr>
+                </thead>
+
+                <tbody id="branchTableBody">
+                    <!-- Branch data will load here -->
+                </tbody>
+            </table>
+
+        </section>
+
+    </main>
+
+    <script src="branches.js"></script>
+
+</body>
+</html>

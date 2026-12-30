@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Management - AIWIZE Finance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <h2>AIWIZE <span>Finance</span></h2>
+    <a href="index.html">Back to Dashboard</a>
+</header>
+
+<main class="main-content">
+
+    <h1>Employee Management</h1>
+    <p>Manage all registered employees</p>
+
+    <section class="panel">
+        <h2>Add New Employee</h2>
+
+        <form id="employeeForm" class="form-grid">
+
+            <input type="text" id="employeeCode"
+                   placeholder="Employee Code" required>
+
+            <input type="text" id="fullName"
+                   placeholder="Full Name" required>
+
+            <input type="email" id="email"
+                   placeholder="Email Address" required>
+
+            <input type="text" id="phone"
+                   placeholder="Phone Number" required>
+
+            <input type="text" id="designation"
+                   placeholder="Designation" required>
+
+            <input type="date" id="hireDate" required>
+
+            <input type="number" id="branchId"
+                   placeholder="Branch ID" required>
+
+            <select id="employmentStatus" required>
+                <option value="">Select Employment Status</option>
+                <option value="ACTIVE">ACTIVE</option>
+                <option value="INACTIVE">INACTIVE</option>
+            </select>
+
+            <button type="submit">Add Employee</button>
+
+        </form>
+
+        <p id="message"></p>
+    </section>
+
+    <section class="panel">
+        <h2>All Employees</h2>
+
+        <button type="button" onclick="loadEmployees()">
+            Refresh Employees
+        </button>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Employee Code</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                    <th>Designation</th>
+                    <th>Branch ID</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            <tbody id="employeeTableBody"></tbody>
+        </table>
+    </section>
+
+</main>
+
+<script src="employees.js"></script>
+
+</body>
+</html>

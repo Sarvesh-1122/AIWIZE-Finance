@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIWIZE Finance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h2>AIWIZE <span>Finance</span></h2>
+        <div class="admin">Administrator</div>
+    </header>
+
+    <div class="layout">
+
+        <aside class="sidebar">
+            <h3>Main Menu</h3>
+            <a href="#" class="active">Dashboard</a>
+            <a href="branches.html">Branches</a>
+            <a href="customers.html">Customers</a>
+            <a href="employees.html">Employees</a>
+            <a href="credit-policies.html">Credit Policies</a>
+            <a href="loan-applications.html">Loan Applications</a>
+            <a href="loans.html">Loans</a>
+            <a href="emi-schedules.html">EMI Schedules</a>
+            <a href="payments.html">Payments</a>
+            <a href="documents.html">Documents</a>
+        </aside>
+
+        <main class="content">
+
+            <h1>Dashboard Overview</h1>
+            <p class="subtitle">Welcome to AIWIZE Finance Management System</p>
+
+            <section class="cards">
+
+                <div class="card">
+                    <h3>Total Customers</h3>
+                    <h1 id="customerCount">0</h1>
+                </div>
+
+                <div class="card">
+                    <h3>Loan Applications</h3>
+                    <h1 id="applicationCount">0</h1>
+                </div>
+
+                <div class="card">
+                    <h3>Total Loans</h3>
+                    <h1 id="loanCount">0</h1>
+                </div>
+
+                <div class="card">
+                    <h3>Total Payments</h3>
+                    <h1 id="paymentCount">0</h1>
+                </div>
+
+            </section>
+
+            <section class="panel">
+                <h2>Welcome to AIWIZE Finance</h2>
+                <p>
+                    Manage customers, loan applications, loan accounts,
+                    EMI schedules, payments and documents from one platform.
+                </p>
+                <button onclick="loadDashboard()">Refresh Dashboard</button>
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

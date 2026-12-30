@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Management - AIWIZE Finance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <h2>AIWIZE <span>Finance</span></h2>
+    <a href="index.html">Back to Dashboard</a>
+</header>
+
+<main class="main-content">
+
+    <h1>Payment Management</h1>
+    <p>Manage all loan payments and transactions</p>
+
+    <!-- Add Payment Form -->
+    <section class="panel">
+        <h2 id="formHeading">Add New Payment</h2>
+
+        <form id="paymentForm" class="form-grid">
+
+            <input type="number" id="loanId"
+                   placeholder="Loan ID" min="1" required>
+
+            <input type="number" id="emiId"
+                   placeholder="EMI ID (Optional)" min="1">
+
+            <input type="text" id="transactionReference"
+                   placeholder="Transaction Reference" required>
+
+            <input type="number" id="amount"
+                   placeholder="Payment Amount" min="0.01"
+                   step="0.01" required>
+
+            <select id="paymentMode" required>
+                <option value="">Select Payment Mode</option>
+                <option value="CASH">CASH</option>
+                <option value="UPI">UPI</option>
+                <option value="NEFT">NEFT</option>
+                <option value="RTGS">RTGS</option>
+                <option value="CHEQUE">CHEQUE</option>
+                <option value="DEBIT_CARD">DEBIT_CARD</option>
+            </select>
+
+            <select id="paymentStatus" required>
+                <option value="">Select Payment Status</option>
+                <option value="PENDING">PENDING</option>
+                <option value="SUCCESS">SUCCESS</option>
+                <option value="FAILED">FAILED</option>
+            </select>
+
+            <input type="datetime-local" id="paymentDate" required>
+
+            <input type="text" id="remarks"
+                   placeholder="Remarks">
+
+            <button type="submit" id="submitButton">
+                Add Payment
+            </button>
+
+            <button type="button" id="cancelEdit"
+                    style="display:none;">
+                Cancel Edit
+            </button>
+
+        </form>
+
+        <p id="message"></p>
+    </section>
+
+    <!-- All Payments -->
+    <section class="panel">
+
+        <h2>All Payments</h2>
+
+        <button type="button" id="refreshPayments">
+            Refresh Payments
+        </button>
+
+        <div style="overflow-x:auto;">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Loan ID</th>
+                        <th>EMI ID</th>
+                        <th>Transaction Reference</th>
+                        <th>Amount</th>
+                        <th>Payment Mode</th>
+                        <th>Status</th>
+                        <th>Payment Date</th>
+                        <th>Remarks</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="paymentTableBody">
+                </tbody>
+            </table>
+
+        </div>
+    </section>
+
+</main>
+
+<script src="payments.js"></script>
+
+</body>
+</html>

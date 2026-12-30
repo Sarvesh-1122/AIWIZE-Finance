@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Loan Application Management - AIWIZE Finance</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <h2>AIWIZE <span>Finance</span></h2>
+        <a href="index.html">Back to Dashboard</a>
+    </header>
+
+    <main class="main-content">
+
+        <h1>Loan Application Management</h1>
+        <p>Manage all customer loan applications</p>
+
+        <!-- Add / Update Application Form -->
+        <section class="panel">
+
+            <h2 id="formHeading">Submit New Loan Application</h2>
+
+            <form id="applicationForm" class="form-grid">
+
+                <!-- Customer ID -->
+                <input
+                    type="number"
+                    id="customerId"
+                    placeholder="Customer ID"
+                    min="1"
+                    required>
+
+                <!-- Branch ID -->
+                <input
+                    type="number"
+                    id="branchId"
+                    placeholder="Branch ID"
+                    min="1"
+                    required>
+
+                <!-- Assigned Employee ID -->
+                <input
+                    type="number"
+                    id="assignedEmployeeId"
+                    placeholder="Assigned Employee ID (Optional)"
+                    min="1">
+
+                <!-- Credit Policy ID -->
+                <input
+                    type="number"
+                    id="creditPolicyId"
+                    placeholder="Credit Policy ID"
+                    min="1"
+                    required>
+
+                <!-- Application Number -->
+                <input
+                    type="text"
+                    id="applicationNumber"
+                    placeholder="Application Number (e.g. LA2026003)"
+                    required>
+
+                <!-- Application Date -->
+                <input
+                    type="date"
+                    id="applicationDate"
+                    required>
+
+                <!-- Requested Amount -->
+                <input
+                    type="number"
+                    id="requestedAmount"
+                    placeholder="Requested Loan Amount"
+                    min="1"
+                    required>
+
+                <!-- Loan Purpose -->
+                <input
+                    type="text"
+                    id="loanPurpose"
+                    placeholder="Loan Purpose"
+                    required>
+
+                <!-- Requested Tenure -->
+                <input
+                    type="number"
+                    id="requestedTenureMonths"
+                    placeholder="Requested Tenure (Months)"
+                    min="1"
+                    required>
+
+                <!-- Application Status -->
+                <select id="applicationStatus" required>
+
+                    <option value="">Select Application Status</option>
+
+                    <option value="PENDING">PENDING</option>
+
+                    <option value="APPROVED">APPROVED</option>
+
+                    <option value="REJECTED">REJECTED</option>
+
+                </select>
+
+                <!-- Remarks -->
+                <input
+                    type="text"
+                    id="remarks"
+                    placeholder="Remarks">
+
+                <!-- Submit Button -->
+                <button type="submit" id="submitButton">
+                    Submit Application
+                </button>
+
+                <!-- Cancel Edit Button -->
+                <button
+                    type="button"
+                    id="cancelEdit"
+                    style="display: none;">
+
+                    Cancel Edit
+
+                </button>
+
+            </form>
+
+            <p id="message"></p>
+
+        </section>
+
+
+        <!-- All Loan Applications -->
+        <section class="panel">
+
+            <h2>All Loan Applications</h2>
+
+            <!-- Refresh Button -->
+            <button
+                type="button"
+                id="refreshApplications">
+
+                Refresh Applications
+
+            </button>
+
+            <br><br>
+
+            <!-- Applications Table -->
+            <div style="overflow-x: auto;">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>ID</th>
+
+                            <th>Application Number</th>
+
+                            <th>Customer</th>
+
+                            <th>Branch</th>
+
+                            <th>Requested Amount</th>
+
+                            <th>Purpose</th>
+
+                            <th>Tenure</th>
+
+                            <th>Status</th>
+
+                            <th>Actions</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="applicationTableBody">
+
+                        <!-- Data loaded using JavaScript -->
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- JavaScript -->
+    <script src="loan-applications.js"></script>
+
+</body>
+
+</html>
