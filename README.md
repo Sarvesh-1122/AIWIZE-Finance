@@ -1,55 +1,31 @@
-# AIWIZE Finance
+# AIWIZE Finance – Loan Application Management System
 
-AIWIZE Finance is a Spring Boot based loan and finance management application.
+AIWIZE Finance is a Java-based Loan Application Management System designed to simplify and manage the complete loan lifecycle, including customer registration, loan applications, loan approvals, EMI schedules, payments, and document verification.
 
-## Technology Stack
+## 🛠️ Technology Stack
+
+### Backend Development
 - Java
 - Spring Boot
-- Spring Data JPA / Hibernate
-- Spring Security
-- Maven
-- HTML, CSS and JavaScript
-- Relational database (configured through environment variables)
+- Spring Data JPA
+- Hibernate (ORM)
+- Spring Security (Authentication & Authorization)
+- RESTful APIs
 
-## Main Modules
-- Branch Management
-- Credit Policy Management
-- Customer Management
-- Employee Management
-- Loan Application Management
-- Loan Management
-- Loan Document Management
-- EMI Schedule Management
-- Payment Management
+### Frontend Development
+- HTML5
+- CSS3
+- JavaScript
 
-## Project Structure
-The backend follows a layered architecture:
-- controller – REST API endpoints
-- service and service/impl – business logic
-- repository – data access
-- entity – JPA entities
-- dto/request and dto/response – API request and response models
-- config – application configuration
-- exception – global exception handling
+### Database
+- MySQL
+- MySQL Workbench
 
-Frontend pages and assets are under src/main/resources/static.
-
-## Configuration
-Set these environment variables before running the application:
-- DB_URL
-- DB_USERNAME
-- DB_PASSWORD
-
-Do not commit real credentials or secrets.
-
-## Run Locally
-1. Configure the database environment variables.
-2. Run ./mvnw spring-boot:run (Linux/macOS) or mvnw.cmd spring-boot:run (Windows).
-
-The application uses port 8080 by default.
-
-## Build
-Run ./mvnw clean package.
+### Build & Development Tools
+- Apache Maven
+- Spring Tool Suite (STS)
+- Git
+- GitHub
 
 
 
