@@ -30,6 +30,22 @@ AIWIZE Finance is a Java-based Loan Application Management System designed to si
 
 
 
+## 🚀 Key Features
+
+- **Admin Dashboard:** View overall system statistics and manage loan operations.
+- **Branch Management:** Add, update, and manage bank branches.
+- **Credit Policy Management:** Manage loan policies and credit eligibility criteria.
+- **Customer Management:** Register and maintain customer information.
+- **EMI Schedule Management:** Generate and manage customer EMI schedules.
+- **Employee Management:** Manage employee details and records.
+- **Loan Application Management:** Submit, track, and process loan applications.
+- **Loan Document Management:** Upload, verify, and manage loan-related documents.
+- **Loan Management:** Manage approved loans and loan account details.
+- **Payment Management:** Record and track loan payments and transactions.
+
+
+
+
 
 ## 📸 Project Screenshots
 
