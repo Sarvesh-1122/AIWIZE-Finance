@@ -78,3 +78,40 @@ AIWIZE Finance is a Java-based Loan Application Management System designed to si
 
 ### 10. Loan Document Management
 ![Loan Documents](screenshots/loan-document-management.webp)
+
+
+
+
+
+## 📁 Project Structure
+
+```text
+AIWIZE-Finance/
+│
+├── src/
+│   ├── main/
+│   │   ├── java/com/aiwize/finance/
+│   │   │   ├── controller/
+│   │   │   ├── service/
+│   │   │   │   └── impl/
+│   │   │   ├── repository/
+│   │   │   ├── entity/
+│   │   │   ├── dto/
+│   │   │   │   ├── request/
+│   │   │   │   └── response/
+│   │   │   ├── config/
+│   │   │   └── exception/
+│   │   │
+│   │   └── resources/
+│   │       ├── static/
+│   │       └── application.properties
+│   │
+│   └── test/
+│
+├── screenshots/
+├── .gitignore
+├── README.md
+├── pom.xml
+├── mvnw
+└── mvnw.cmd
+```
